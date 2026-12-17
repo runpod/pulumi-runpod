@@ -98,7 +98,7 @@ dotnet add package Pulumi.Runpod
 
 ## Configuration
 
-Set your RunPod API key:
+Set your Runpod API key:
 
 ```bash
 pulumi config set runpod:apiKey --secret YOUR_API_KEY
