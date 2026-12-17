@@ -1,7 +1,7 @@
 name: runpod-example
 runtime: yaml
 
-# Set your RunPod API key via: pulumi config set runpod:apiKey --secret YOUR_KEY
+# Set your Runpod API key via: pulumi config set runpod:apiKey --secret YOUR_KEY
 # Or set the RUNPOD_API_KEY environment variable.
 
 resources:
